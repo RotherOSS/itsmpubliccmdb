@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ITSMPublicCMDB\n"
-"POT-Creation-Date: 2026-09-15 15:37+0000\n"
+"POT-Creation-Date: 2026-11-30 15:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,8 +10,108 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Template: PublicITSMConfigItemOverviewSmall
+msgid "No config item data found."
+msgstr ""
+
+#. Template: PublicITSMConfigItemSearch
+msgid "Class"
+msgstr ""
+
+#. Template: PublicITSMConfigItemSearch
+msgid "Deployment State"
+msgstr ""
+
+#. Template: PublicITSMConfigItemSearch
+msgid "Incident State"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItem.pm
+msgid "Overview: ITSM ConfigItem"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItemSearch.pm
+msgid "No permission"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItemSearch.pm
+msgid "Filter invalid!"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItemSearch.pm
+msgid "Search params invalid!"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItemZoom.pm
+msgid "No ConfigItemID is given!"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItemZoom.pm
+msgid "ConfigItem not found!"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItemZoom.pm
+msgid "operational"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItemZoom.pm
+msgid "warning"
+msgstr ""
+
+#. Perl Module: Kernel/Modules/PublicITSMConfigItemZoom.pm
+msgid "incident"
+msgstr ""
+
+#. Perl Module: Kernel/Output/HTML/ITSMConfigItem/PublicOverviewSmall.pm
+msgid "Current Deployment State"
+msgstr ""
+
+#. Perl Module: Kernel/Output/HTML/ITSMConfigItem/PublicOverviewSmall.pm
+msgid "Deployment State Type"
+msgstr ""
+
+#. Perl Module: Kernel/Output/HTML/ITSMConfigItem/PublicOverviewSmall.pm
+msgid "Current Incident State"
+msgstr ""
+
+#. Perl Module: Kernel/Output/HTML/ITSMConfigItem/PublicOverviewSmall.pm
+msgid "Current Incident State Type"
+msgstr ""
+
+#. Perl Module: Kernel/Output/HTML/ITSMConfigItem/PublicOverviewSmall.pm
+msgid "Last changed"
+msgstr ""
+
+#. SysConfig
+msgid "0 - Hidden"
+msgstr ""
+
+#. SysConfig
+msgid "1 - Shown"
+msgstr ""
+
 #. SysConfig
 msgid "Color definitions for the public interface."
+msgstr ""
+
+#. SysConfig
+msgid "Config Item"
+msgstr ""
+
+#. SysConfig
+msgid "Config item zoom."
+msgstr ""
+
+#. SysConfig
+msgid "Configuration Management Database."
+msgstr ""
+
+#. SysConfig
+msgid "Define a set of conditions under which a config item can be publicly seen. Name is the only mandatory attribute. If no other options are given, all config items will be visible under that category."
+msgstr ""
+
+#. SysConfig
+msgid "Defines an overview module to show the small view of a configuration item list."
 msgstr ""
 
 #. SysConfig
@@ -23,11 +123,23 @@ msgid "Defines the default config item order in the config item search result of
 msgstr ""
 
 #. SysConfig
+msgid "Defines the default shown config item search attribute for config item search screen."
+msgstr ""
+
+#. SysConfig
+msgid "Defines the default shown config item search attribute for config item search screen. Example: \"Key\" must have the name of the Dynamic Field in this case 'X', \"Content\" must have the value of the Dynamic Field depending on the Dynamic Field type,  Text: 'a text', Dropdown: '1', Date/Time: 'Search_DynamicField_XTimeSlotStartYear=1974; Search_DynamicField_XTimeSlotStartMonth=01; Search_DynamicField_XTimeSlotStartDay=26; Search_DynamicField_XTimeSlotStartHour=00; Search_DynamicField_XTimeSlotStartMinute=00; Search_DynamicField_XTimeSlotStartSecond=00; Search_DynamicField_XTimeSlotStopYear=2013; Search_DynamicField_XTimeSlotStopMonth=01; Search_DynamicField_XTimeSlotStopDay=26; Search_DynamicField_XTimeSlotStopHour=23; Search_DynamicField_XTimeSlotStopMinute=59; Search_DynamicField_XTimeSlotStopSecond=59;' and or 'Search_DynamicField_XTimePointFormat=week; Search_DynamicField_XTimePointStart=Before; Search_DynamicField_XTimePointValue=7';."
+msgstr ""
+
+#. SysConfig
 msgid "Defines the search limit for the PublicITSMConfigItemSearch screen."
 msgstr ""
 
 #. SysConfig
 msgid "Dynamic fields shown in the config item overview screen of the public interface."
+msgstr ""
+
+#. SysConfig
+msgid "ITSM config item overview."
 msgstr ""
 
 #. SysConfig
@@ -67,9 +179,18 @@ msgid "Public users have the possibility to manually switch between historic CI 
 msgstr ""
 
 #. SysConfig
+msgid "Search config items."
+msgstr ""
+
+#. SysConfig
 msgid "Title for the public interface overview."
 msgstr ""
 
 #. SysConfig
 msgid "Title for the public interface search."
 msgstr ""
+
+#. SysConfig
+msgid "Which general information is shown in the header."
+msgstr ""
+

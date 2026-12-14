@@ -36,6 +36,12 @@ sub new {
     # allocate new hash for object
     my $Self = {%Param};
 
+    # get form id
+    $Self->{FormID} = $Kernel::OM->Get('Kernel::System::Web::FormCache')->PrepareFormID(
+        ParamObject  => $Kernel::OM->Get('Kernel::System::Web::Request'),
+        LayoutObject => $Kernel::OM->Get('Kernel::Output::HTML::Layout'),
+    );
+
     # clear any active login to enforce security
     delete $Self->{UserID};
 
@@ -65,6 +71,15 @@ sub Run {
         Valid       => 1,
         ObjectType  => ['ITSMConfigItem'],
         FieldFilter => $Config->{DynamicField},
+    );
+
+    # populate all configured dynamic fields as ACL-visible
+    my %Visibility = map { ( "DynamicField_$_->{Name}" => 1 ) } $Self->{DynamicField}->@*;
+    $Kernel::OM->Get('Kernel::System::Cache')->Set(
+        Type  => 'HiddenFields',
+        Key   => $Self->{FormID},
+        Value => {%Visibility},
+        TTL   => 60 * 20,           # 20 min
     );
 
     # build NavigationBar & to get the output faster!
@@ -131,6 +146,15 @@ sub Run {
 
     my %PageNav;
     if ( $Self->{Subaction} eq 'SearchAction' ) {
+
+        # delete hidden fields cache
+        $Kernel::OM->Get('Kernel::System::Cache')->Delete(
+            Type => 'HiddenFields',
+            Key  => $Self->{FormID},
+        );
+
+        # remove all form data
+        $Kernel::OM->Get('Kernel::System::Web::FormCache')->FormIDRemove( FormID => $Self->{FormID} );
 
         my $SortBy = $ParamObject->GetParam( Param => 'SortBy' )
             || $Config->{'SortBy::Default'}
@@ -558,6 +582,9 @@ sub Run {
 
         $LayoutObject->Block(
             Name => 'SearchForm',
+            Data => {
+                FormID => $Self->{FormID},
+            }
         );
 
         my %Defaults;

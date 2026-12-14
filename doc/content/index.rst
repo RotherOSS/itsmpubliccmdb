@@ -22,18 +22,18 @@ Configuration
 =============
 
 System requirements
--------------------
+===================
 
 Framework
-^^^^^^^^^
+---------
 OTOBO 11.0.x
 
 Packages
-^^^^^^^^
+--------
 ITSMConfigurationManagement 11.0.1
 
 Third-party software
-^^^^^^^^^^^^^^^^^^^^
+--------------------
 Not applicable
 
 Basic Configuration
@@ -48,57 +48,34 @@ By default, item version details are not traceable. However, that feature may be
 
 Configuration Reference
 -----------------------
+
 Core::ITSMConfigItem
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Public::ConfigItem::PermissionConditions###02
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Define a set of conditions under which a config item can be publicly seen. Name is the only mandatory attribute. If no other options are given, all config items will be visible under that category.
-
-Public::ConfigItem::PermissionConditions###01
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Define a set of conditions under which a config item can be publicly seen. Name is the only mandatory attribute. If no other options are given, all config items will be visible under that category.
-
-Public::ConfigItem::PermissionConditions###03
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Define a set of conditions under which a config item can be publicly seen. Name is the only mandatory attribute. If no other options are given, all config items will be visible under that category.
-
-Public::ConfigItem::PermissionConditions###04
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Define a set of conditions under which a config item can be publicly seen. Name is the only mandatory attribute. If no other options are given, all config items will be visible under that category.
-
-Public::ConfigItem::PermissionConditions###05
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Define a set of conditions under which a config item can be publicly seen. Name is the only mandatory attribute. If no other options are given, all config items will be visible under that category.
-
-Public::ConfigItem::PermissionConditionColumns###Default
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-
 
 Public::ConfigItem::PermissionConditionColumns###01
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
 
-Public::ConfigItem::PermissionConditionColumns###02
+Public::ConfigItem::PermissionConditionColumns###Default
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
 
-Public::ConfigItem::PermissionConditionColumns###03
+Public::ConfigItem::PermissionConditions###01
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-
-
-Public::ConfigItem::PermissionConditionColumns###04
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-
-
-Public::ConfigItem::PermissionConditionColumns###05
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-
+Define a set of conditions under which a config item can be publicly seen. Name is the only mandatory attribute. If no other options are given, all config items will be visible under that category.
 
 Frontend::Public
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 AutoComplete::Public###Default
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Defines the config options for the autocompletion feature.
+
+AutoComplete::Public###DynamicFieldDBSearch
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Defines the config options for the autocompletion feature.
+
+AutoComplete::Public###DynamicFieldReference
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Defines the config options for the autocompletion feature.
 
@@ -109,11 +86,11 @@ Color definitions for the public interface.
 Frontend::Public::ModuleRegistration
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-PublicFrontend::Module###PublicITSMConfigItem
+PublicFrontend::Module###AgentReferenceSearch
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Frontend module registration for the public interface.
 
-PublicFrontend::Module###PublicITSMConfigItemZoom
+PublicFrontend::Module###PublicITSMConfigItem
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Frontend module registration for the public interface.
 
@@ -122,6 +99,10 @@ PublicFrontend::Module###PublicITSMConfigItemAttachment
 Frontend module registration for the public interface.
 
 PublicFrontend::Module###PublicITSMConfigItemSearch
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Frontend module registration for the public interface.
+
+PublicFrontend::Module###PublicITSMConfigItemZoom
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Frontend module registration for the public interface.
 
@@ -150,13 +131,13 @@ Main menu item registration.
 Frontend::Public::View::ConfigItem
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-ITSMConfigItem::Frontend::PublicITSMConfigItem###Title
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Title for the public interface overview.
-
 ITSMConfigItem::Frontend::PublicITSMConfigItem###PageShown
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Number of config items to be displayed in each page of the public interface.
+
+ITSMConfigItem::Frontend::PublicITSMConfigItem###Title
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Title for the public interface overview.
 
 Frontend::Public::View::ConfigItemOverview
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -172,25 +153,9 @@ Defines an overview module to show the small view of a configuration item list.
 Frontend::Public::View::ConfigItemSearch
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###DeploymentState
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Class
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Includes deployment states in the config item search of the public interface.
-
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###SortBy::Default
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Defines the default config item attribute for config item sorting of the config item search result of the public interface.
-
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Title
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Title for the public interface search.
-
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Defaults###Number
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Defines the default shown config item search attribute for config item search screen.
-
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###SearchLimit
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Defines the search limit for the PublicITSMConfigItemSearch screen.
+Includes classes in the config item search of the public interface.
 
 ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Defaults###DeploymentStateIDs
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
@@ -200,40 +165,60 @@ ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Defaults###DynamicField
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Defines the default shown config item search attribute for config item search screen. Example: "Key" must have the name of the Dynamic Field in this case 'X', "Content" must have the value of the Dynamic Field depending on the Dynamic Field type,  Text: 'a text', Dropdown: '1', Date/Time: 'Search_DynamicField_XTimeSlotStartYear=1974; Search_DynamicField_XTimeSlotStartMonth=01; Search_DynamicField_XTimeSlotStartDay=26; Search_DynamicField_XTimeSlotStartHour=00; Search_DynamicField_XTimeSlotStartMinute=00; Search_DynamicField_XTimeSlotStartSecond=00; Search_DynamicField_XTimeSlotStopYear=2013; Search_DynamicField_XTimeSlotStopMonth=01; Search_DynamicField_XTimeSlotStopDay=26; Search_DynamicField_XTimeSlotStopHour=23; Search_DynamicField_XTimeSlotStopMinute=59; Search_DynamicField_XTimeSlotStopSecond=59;' and or 'Search_DynamicField_XTimePointFormat=week; Search_DynamicField_XTimePointStart=Before; Search_DynamicField_XTimePointValue=7';.
 
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Number
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Defaults###IncidentStateIDs
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Includes the number in the config item search of the public interface.
-
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###IncidentState
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Includes incident states in the config item search of the public interface.
-
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Order::Default
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Defines the default config item order in the config item search result of the public interface. Up: oldest on top. Down: latest on top.
+Defines the default shown config item search attribute for config item search screen.
 
 ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Defaults###Name
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Defines the default shown config item search attribute for config item search screen.
 
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Defaults###IncidentStateIDs
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Defaults###Number
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Defines the default shown config item search attribute for config item search screen.
 
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###SuppressFuzzyLogic
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###DeploymentState
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Defines the search limit for the PublicITSMConfigItemSearch screen.
+Includes deployment states in the config item search of the public interface.
 
-ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Class
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###IncidentState
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Includes classes in the config item search of the public interface.
+Includes incident states in the config item search of the public interface.
 
 ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Name
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Includes the name in the config item search of the public interface.
 
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Number
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Includes the number in the config item search of the public interface.
+
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Order::Default
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Defines the default config item order in the config item search result of the public interface. Up: oldest on top. Down: latest on top.
+
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###SearchLimit
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Defines the search limit for the PublicITSMConfigItemSearch screen.
+
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###SortBy::Default
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Defines the default config item attribute for config item sorting of the config item search result of the public interface.
+
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###SuppressFuzzyLogic
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Defines the search limit for the PublicITSMConfigItemSearch screen.
+
+ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###Title
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Title for the public interface search.
+
 Frontend::Public::View::ConfigItemZoom
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+ITSMConfigItem::Frontend::PublicITSMConfigItemZoom###GeneralInfo
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+Which general information is shown in the header.
 
 ITSMConfigItem::Frontend::PublicITSMConfigItemZoom###VersionsEnabled
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
@@ -242,10 +227,6 @@ Public users can see historic CI versions.
 ITSMConfigItem::Frontend::PublicITSMConfigItemZoom###VersionsSelectable
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 Public users have the possibility to manually switch between historic CI versions.
-
-ITSMConfigItem::Frontend::PublicITSMConfigItemZoom###GeneralInfo
-""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Which general information is shown in the header.
 
 About
 =======

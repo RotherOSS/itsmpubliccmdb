@@ -625,4 +625,18 @@
             <Item ValueType="String">ConfigItem Search</Item>
         </Value>
     </Setting>
+    <Setting Name="DynamicFieldScreens###ITSMConfigurationManagement" Required="1" Valid="1">
+        <Description Translatable="1">This configuration defines all possible screens to enable or disable dynamic fields.</Description>
+        <Navigation>Frontend::Base::DynamicFieldScreens</Navigation>
+        <Value>
+            <Hash>
+                <Item Key="ITSMConfigItem::Frontend::AgentITSMConfigItemEdit###DynamicField">AgentITSMConfigItemEdit</Item>
+                <Item Key="ITSMConfigItem::Frontend::AgentITSMConfigItemPrint###DynamicField">AgentITSMConfigItemPrint</Item>
+                <Item Key="ITSMConfigItem::Frontend::AgentITSMConfigItemSearch###DynamicField">AgentITSMConfigItemSearch</Item>
+                <Item Key="ITSMConfigItem::Frontend::AgentITSMConfigItemZoom###DynamicField">AgentITSMConfigItemZoom</Item>
+                <Item Key="ITSMConfigItem::Frontend::CustomerITSMConfigItemSearch###DynamicField">CustomerITSMConfigItemSearch</Item>
+                <Item Key="ITSMConfigItem::Frontend::PublicITSMConfigItemSearch###DynamicField">PublicITSMConfigItemSearch</Item>
+            </Hash>
+        </Value>
+    </Setting>
 </otobo_config>
